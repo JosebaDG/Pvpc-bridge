@@ -1,5 +1,5 @@
 {
- "generado_en": "2026-11-29T01:27:42+00:00",
+ "generado_en": "2026-11-30T02:04:32+00:00",
  "aviso_fuente": "Fuente de los datos de precios y generación: Red Eléctrica (REE), REData, https://www.ree.es/es/datos/apidatos. Uso informativo y no comercial según el aviso legal de REE (https://www.ree.es/es/aviso-legal). Datos meteorológicos: Open-Meteo.com, CC BY 4.0.",
  "generado_por": "datos/herramientas/actualizar_historico.py",
  "indice_de_consultas": "datos/consultas/indice.json",
@@ -23,10 +23,10 @@
    "consultas_semilla_inferida": 1,
    "descargado_entre": [
     "2026-10-09T11:13:06+00:00",
-    "2026-11-29T01:27:27+00:00"
+    "2026-11-30T02:04:12+00:00"
    ],
-   "bytes_json_descargados": 17320425,
-   "ultima_actualizacion_declarada_por_ree": "2026-11-28T20:46:46.000+01:00",
+   "bytes_json_descargados": 17330190,
+   "ultima_actualizacion_declarada_por_ree": "2026-11-29T20:46:09.000+01:00",
    "archivos": [
     {
      "ruta": "datos/historico/pvpc_peninsula_horario/2021.csv",
@@ -70,17 +70,17 @@
     },
     {
      "ruta": "datos/historico/pvpc_peninsula_horario/2026.csv",
-     "registros": 7992,
-     "bytes": 428472,
-     "sha256": "f5004f671b3066a4f9ee0c5ed11fc093377db5803dd5e2fac5f244bab1488db2",
+     "registros": 8016,
+     "bytes": 429767,
+     "sha256": "25b6ed6620faf2d26647e78ddd9363ba219515b518b0d7fd608be29e41d64731",
      "desde": "2026-01-01T00:00:00+01:00",
-     "hasta": "2026-11-29T23:00:00+01:00"
+     "hasta": "2026-11-30T23:00:00+01:00"
     }
    ],
-   "registros": 48193,
+   "registros": 48217,
    "rango": [
     "2021-06-01T00:00:00+02:00",
-    "2026-11-29T23:00:00+01:00"
+    "2026-11-30T23:00:00+01:00"
    ]
   },
   {
@@ -102,10 +102,10 @@
    "consultas_semilla_inferida": 1,
    "descargado_entre": [
     "2026-10-09T11:13:06+00:00",
-    "2026-11-29T01:27:27+00:00"
+    "2026-11-30T02:04:12+00:00"
    ],
-   "bytes_json_descargados": 17320425,
-   "ultima_actualizacion_declarada_por_ree": "2026-11-28T20:46:46.000+01:00",
+   "bytes_json_descargados": 17330190,
+   "ultima_actualizacion_declarada_por_ree": "2026-11-29T20:46:09.000+01:00",
    "archivos": [
     {
      "ruta": "datos/historico/spot_mercado_diario/2014.csv",
@@ -205,18 +205,18 @@
     },
     {
      "ruta": "datos/historico/spot_mercado_diario/2026.csv",
-     "registros": 31968,
-     "bytes": 1676353,
-     "sha256": "993b4c2fc66baf0ed6d639eea96841b761d0ca7f74c4d994324b7e48c607d113",
+     "registros": 32064,
+     "bytes": 1681483,
+     "sha256": "a94dbca864febc84591bdcdbe73677b93ec1f9e6028ecdc6f2b259d0d345dd7c",
      "desde": "2026-01-01T00:00:00+01:00",
-     "hasta": "2026-11-29T23:45:00+01:00"
+     "hasta": "2026-11-30T23:45:00+01:00"
     }
    ],
    "nota": "Sale de la misma respuesta que el PVPC: no cuesta peticiones extra.",
-   "registros": 163440,
+   "registros": 163536,
    "rango": [
     "2014-01-01T00:00:00+01:00",
-    "2026-11-29T23:45:00+01:00"
+    "2026-11-30T23:45:00+01:00"
    ]
   },
   {
@@ -238,9 +238,9 @@
    "consultas_semilla_inferida": 1,
    "descargado_entre": [
     "2026-10-09T11:13:24+00:00",
-    "2026-11-29T01:27:41+00:00"
+    "2026-11-30T02:04:31+00:00"
    ],
-   "bytes_json_descargados": 8933958,
+   "bytes_json_descargados": 8933926,
    "ultima_actualizacion_declarada_por_ree": "2026-11-26T08:26:35.000+01:00",
    "archivos": [
     {
