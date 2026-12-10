@@ -287,3 +287,5 @@ momento_utc,serie,url,resultado,detalle
 2026-12-08T06:48:30+00:00,generacion,https://apidatos.ree.es/es/datos/generacion/estructura-generacion?end_date=2026-12-31T23%3A59&start_date=2026-01-01T00%3A00&time_trunc=day,ok,
 2026-12-09T04:56:08+00:00,precios,https://apidatos.ree.es/es/datos/mercados/precios-mercados-tiempo-real?end_date=2026-12-31T23%3A59&start_date=2026-12-01T00%3A00&time_trunc=hour,ok,
 2026-12-09T04:56:32+00:00,generacion,https://apidatos.ree.es/es/datos/generacion/estructura-generacion?end_date=2026-12-31T23%3A59&start_date=2026-01-01T00%3A00&time_trunc=day,ok,
+2026-12-10T08:55:53+00:00,precios,https://apidatos.ree.es/es/datos/mercados/precios-mercados-tiempo-real?end_date=2026-12-31T23%3A59&start_date=2026-12-01T00%3A00&time_trunc=hour,ok,
+2026-12-10T08:56:20+00:00,generacion,https://apidatos.ree.es/es/datos/generacion/estructura-generacion?end_date=2026-12-31T23%3A59&start_date=2026-01-01T00%3A00&time_trunc=day,ok,
