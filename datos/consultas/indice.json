@@ -1087,12 +1087,12 @@
    "url": "https://apidatos.ree.es/es/datos/mercados/precios-mercados-tiempo-real?end_date=2026-10-31T23%3A59&start_date=2026-10-01T00%3A00&time_trunc=hour"
   },
   "b49856f1e0975d0ef803": {
-   "bytes_json": 107899,
-   "guardado_en": "2026-12-11T10:27:51+00:00",
+   "bytes_json": 117637,
+   "guardado_en": "2026-12-12T10:39:26+00:00",
    "origen": "descarga",
    "provisional": true,
    "ruta": "datos/consultas/crudo/b49856f1e0975d0ef803.json.gz",
-   "sha256_json": "4b00f38c448b9fa26ce278c783713529f76e91d3ff5a9275ebb8b2cc7fc40c83",
+   "sha256_json": "0c3daa78b69e7859ae32e201024d8b3317d1af948e123d270931896f10a3980c",
    "url": "https://apidatos.ree.es/es/datos/mercados/precios-mercados-tiempo-real?end_date=2026-12-31T23%3A59&start_date=2026-12-01T00%3A00&time_trunc=hour"
   },
   "b57b3cad50ef06ae18ef": {
@@ -1484,12 +1484,12 @@
    "url": "https://apidatos.ree.es/es/datos/mercados/precios-mercados-tiempo-real?end_date=2016-10-31T23%3A59&start_date=2016-10-01T00%3A00&time_trunc=hour"
   },
   "eee5495e2b034d6b7e21": {
-   "bytes_json": 543817,
-   "guardado_en": "2026-12-11T10:28:09+00:00",
+   "bytes_json": 556324,
+   "guardado_en": "2026-12-12T10:39:42+00:00",
    "origen": "descarga",
    "provisional": true,
    "ruta": "datos/consultas/crudo/eee5495e2b034d6b7e21.json.gz",
-   "sha256_json": "99556b252354b01ee6354ef5d445f84ab61bd5411e5d4de4d9afa90ddbcd2275",
+   "sha256_json": "94c2cea74a1389e1aca321c4d23a66e8768b0f9fa9100f04f807b5c9b8b631aa",
    "url": "https://apidatos.ree.es/es/datos/generacion/estructura-generacion?end_date=2026-12-31T23%3A59&start_date=2026-01-01T00%3A00&time_trunc=day"
   },
   "eff14fa760bb2b44f3ff": {
