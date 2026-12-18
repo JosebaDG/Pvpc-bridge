@@ -1,5 +1,5 @@
 {
- "generado_en": "2026-12-17T23:43:40+00:00",
+ "generado_en": "2026-12-18T23:47:44+00:00",
  "aviso_fuente": "Fuente de los datos de precios y generación: Red Eléctrica (REE), REData, https://www.ree.es/es/datos/apidatos. Uso informativo y no comercial según el aviso legal de REE (https://www.ree.es/es/aviso-legal). Datos meteorológicos: Open-Meteo.com, CC BY 4.0.",
  "generado_por": "datos/herramientas/actualizar_historico.py",
  "indice_de_consultas": "datos/consultas/indice.json",
@@ -23,10 +23,10 @@
    "consultas_semilla_inferida": 1,
    "descargado_entre": [
     "2026-10-09T11:13:06+00:00",
-    "2026-12-17T23:43:21+00:00"
+    "2026-12-18T23:47:18+00:00"
    ],
-   "bytes_json_descargados": 17506341,
-   "ultima_actualizacion_declarada_por_ree": "2026-12-17T20:46:44.000+01:00",
+   "bytes_json_descargados": 17515954,
+   "ultima_actualizacion_declarada_por_ree": "2026-12-18T20:46:16.000+01:00",
    "archivos": [
     {
      "ruta": "datos/historico/pvpc_peninsula_horario/2021.csv",
@@ -70,17 +70,17 @@
     },
     {
      "ruta": "datos/historico/pvpc_peninsula_horario/2026.csv",
-     "registros": 8448,
-     "bytes": 453044,
-     "sha256": "86d6fa8961f6bb8dec9feaa01d96cf2517b41106412a20129b76221978b778a8",
+     "registros": 8472,
+     "bytes": 454330,
+     "sha256": "f1c63bebb5a21500eb2dc4c029299cf23fc2c021b959f115d100fcc69adfd3ea",
      "desde": "2026-01-01T00:00:00+01:00",
-     "hasta": "2026-12-18T23:00:00+01:00"
+     "hasta": "2026-12-19T23:00:00+01:00"
     }
    ],
-   "registros": 48649,
+   "registros": 48673,
    "rango": [
     "2021-06-01T00:00:00+02:00",
-    "2026-12-18T23:00:00+01:00"
+    "2026-12-19T23:00:00+01:00"
    ]
   },
   {
@@ -102,10 +102,10 @@
    "consultas_semilla_inferida": 1,
    "descargado_entre": [
     "2026-10-09T11:13:06+00:00",
-    "2026-12-17T23:43:21+00:00"
+    "2026-12-18T23:47:18+00:00"
    ],
-   "bytes_json_descargados": 17506341,
-   "ultima_actualizacion_declarada_por_ree": "2026-12-17T20:46:44.000+01:00",
+   "bytes_json_descargados": 17515954,
+   "ultima_actualizacion_declarada_por_ree": "2026-12-18T20:46:16.000+01:00",
    "archivos": [
     {
      "ruta": "datos/historico/spot_mercado_diario/2014.csv",
@@ -205,18 +205,18 @@
     },
     {
      "ruta": "datos/historico/spot_mercado_diario/2026.csv",
-     "registros": 33792,
-     "bytes": 1773416,
-     "sha256": "2334fbf41bbc41004d71e45122fc4abd79e63f0da8585a98b536dc32ba26328c",
+     "registros": 33888,
+     "bytes": 1778399,
+     "sha256": "329212402077fb92fb0528d80b6c6bac838b63d93165793a55cc4696ec66e3cc",
      "desde": "2026-01-01T00:00:00+01:00",
-     "hasta": "2026-12-18T23:45:00+01:00"
+     "hasta": "2026-12-19T23:45:00+01:00"
     }
    ],
    "nota": "Sale de la misma respuesta que el PVPC: no cuesta peticiones extra.",
-   "registros": 165264,
+   "registros": 165360,
    "rango": [
     "2014-01-01T00:00:00+01:00",
-    "2026-12-18T23:45:00+01:00"
+    "2026-12-19T23:45:00+01:00"
    ]
   },
   {
@@ -238,10 +238,10 @@
    "consultas_semilla_inferida": 1,
    "descargado_entre": [
     "2026-10-09T11:13:24+00:00",
-    "2026-12-17T23:43:38+00:00"
+    "2026-12-18T23:47:43+00:00"
    ],
-   "bytes_json_descargados": 8979278,
-   "ultima_actualizacion_declarada_por_ree": "2026-12-17T11:29:23.000+01:00",
+   "bytes_json_descargados": 8980666,
+   "ultima_actualizacion_declarada_por_ree": "2026-12-18T08:37:28.000+01:00",
    "archivos": [
     {
      "ruta": "datos/historico/generacion_diaria/2011.csv",
@@ -365,17 +365,17 @@
     },
     {
      "ruta": "datos/historico/generacion_diaria/2026.csv",
-     "registros": 351,
-     "bytes": 60198,
-     "sha256": "dfd674540e99494e0090711907da334fa7eb8612da9b99d40a42d1e7b3673478",
+     "registros": 352,
+     "bytes": 60344,
+     "sha256": "cc4031e6f5a0f90cf2969a0bdf0e551e60d227c274b44584878d256d9f5220df",
      "desde": "2026-01-01",
-     "hasta": "2026-12-17"
+     "hasta": "2026-12-18"
     }
    ],
-   "registros": 5830,
+   "registros": 5831,
    "rango": [
     "2011-01-01",
-    "2026-12-17"
+    "2026-12-18"
    ]
   },
   {
